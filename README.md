@@ -10,7 +10,7 @@ ALT is an educational website designed to help teenagers understand artificial i
 
 
 
-[🌐 Live Website: ALT — AI Literacy for Teens(Click to open)](https://alt-v-bit.github.io/ALT_BOT/ALT_SAA.html)
+[🌐 Live Website: ALT — AI Literacy for Teens(Click to open)](https://alt-v-bit.github.io/ALT_BOT/index.html)
 
 Overview
 
